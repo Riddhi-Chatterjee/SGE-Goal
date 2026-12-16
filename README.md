@@ -4,7 +4,7 @@
 
 ### Spatially-Grounded Goal-Image Synthesis for Robotic Manipulation
 
-**WACV 2027** &nbsp;·&nbsp; Accepted in Round 1
+**WACV 2027** &nbsp;·&nbsp; Accepted in Round 1 &nbsp;·&nbsp; Oral and poster
 
 **Riddhi Chatterjee · Ritish Shrirao · Kushagra Mehrotra · Viswanath Gopalakrishnan**
 
